@@ -1,0 +1,27 @@
+# Yosys 综合脚本 (Google SkyWater 130nm PDK: sky130hd, TT 1.8V 25C)
+read_verilog /work/task2/mac_pe.v
+read_verilog /work/task2/pe_array.v
+read_verilog /work/task2/reg_buf.v
+read_verilog /work/task2/sram_buf.v
+read_verilog /work/task2/quant_unit.v
+read_verilog /work/task2/ctrl_fsm.v
+read_verilog /work/task2/accelerator_top.v
+hierarchy -check -top accelerator_top
+
+# 仅 4KB 权重与键值 SRAM 缓存按宏单元黑盒处理，两块 256B reg_buf 直接综合为标准单元触发器
+blackbox *sram_buf*
+
+proc; opt
+fsm; opt
+memory; opt
+flatten; opt
+techmap; opt
+
+!printf "set_driving_cell sky130_fd_sc_hd__buf_1\nset_load 5\n" > /tmp/abc.constr
+dfflibmap -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use *lpflow* -dont_use *probe*
+abc -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use *lpflow* -dont_use *probe* -constr /tmp/abc.constr -D 6000 -script "+strash;&get,-n;&st;&nf;&put;buffer,-N,16,-c;topo;upsize,-c;dnsize,-c"
+opt_clean -purge
+
+tee -o /work/task3/result/yosys_area.rpt stat -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -top accelerator_top
+write_verilog -noattr -noexpr -blackboxes /work/task3/result/sram_bb.v
+write_verilog -noattr -noexpr /work/task3/result/accelerator_synth.v

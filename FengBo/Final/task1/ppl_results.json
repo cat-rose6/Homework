@@ -1,0 +1,20 @@
+{
+  "Qwen3.5-0.8B": {
+    "model": "D:\\博士生作业\\片上集成系统设计\\Final\\downloads\\Qwen3.5-0.8B",
+    "type": "Original FP32/BF16",
+    "file_size_mb": 1666.0,
+    "wikitext2_ppl": 26.9232,
+    "eval_tokens": 8176,
+    "seq_len": 512,
+    "time_sec": 50.7
+  },
+  "qwen3.5_0.8b_int8.pt": {
+    "model": "D:\\博士生作业\\片上集成系统设计\\Final\\task1\\qwen3.5_0.8b_int8.pt",
+    "type": "W8A8 PTQ (INT8)",
+    "file_size_mb": 962.2,
+    "wikitext2_ppl": 27.3232,
+    "eval_tokens": 8176,
+    "seq_len": 512,
+    "time_sec": 51.0
+  }
+}
