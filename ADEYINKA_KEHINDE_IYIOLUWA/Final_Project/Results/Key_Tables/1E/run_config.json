@@ -1,0 +1,43 @@
+{
+  "version": "task1e_frozen_full_wikitext2_test_v1",
+  "model": "Qwen/Qwen3.5-0.8B",
+  "model_commit_if_available": null,
+  "split": "test",
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1",
+  "test_total_tokens": 297193,
+  "test_token_count": 297193,
+  "token_sha256": "6cbae07a8f785c55d6d2ddf23b9c9524c93467ab001138e6910b78a8893befbf",
+  "context": 2048,
+  "stride": 512,
+  "loss_chunk": 16,
+  "seed": 2026,
+  "dtype": "torch.bfloat16",
+  "quantization": "signed symmetric per-output-channel; FP32 scales; qmax=7 or 127; fake-quant dequantize back into model dtype",
+  "scenarios": "frozen FP16/BF16, all INT8, 4 INT4 blocks, 8 INT4 blocks",
+  "frozen_candidate_blocks": {
+    "mixed04": [
+      3,
+      8,
+      9,
+      13
+    ],
+    "mixed08": [
+      3,
+      8,
+      9,
+      12,
+      13,
+      16,
+      17,
+      18
+    ]
+  },
+  "selection_split_warning": "Frozen policies from Task 1D validation; TEST used before in Task 1B/1C; NOT untouched",
+  "signature": "bb5237bd64a2005aab619dda9172e22fc76620d5d4b445c336aabe356f5fc865",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0"
+  },
+  "gpu": "Tesla T4"
+}

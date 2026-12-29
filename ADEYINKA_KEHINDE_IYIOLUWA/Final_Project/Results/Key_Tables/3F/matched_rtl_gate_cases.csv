@@ -1,0 +1,17 @@
+case,lanes,implementation,cycles,writes,reads,outputs,VCD_bytes,status
+K8_N4_D8_normal_W4_lanes1,1,rtl,683,160,64,64,0,PASS
+K8_N4_D8_normal_W4_lanes1,1,gates,683,160,64,64,3369388,PASS
+K8_N4_D8_normal_W8_lanes1,1,rtl,715,192,64,64,0,PASS
+K8_N4_D8_normal_W8_lanes1,1,gates,715,192,64,64,3535662,PASS
+K8_N4_D8_extreme_W4_lanes1,1,rtl,683,160,64,64,0,PASS
+K8_N4_D8_extreme_W4_lanes1,1,gates,683,160,64,64,3559327,PASS
+K8_N4_D8_extreme_W8_lanes1,1,rtl,715,192,64,64,0,PASS
+K8_N4_D8_extreme_W8_lanes1,1,gates,715,192,64,64,3724089,PASS
+K8_N4_D8_normal_W4_lanes4,4,rtl,347,160,64,64,0,PASS
+K8_N4_D8_normal_W4_lanes4,4,gates,347,160,64,64,3931088,PASS
+K8_N4_D8_normal_W8_lanes4,4,rtl,379,192,64,64,0,PASS
+K8_N4_D8_normal_W8_lanes4,4,gates,379,192,64,64,4097700,PASS
+K8_N4_D8_extreme_W4_lanes4,4,rtl,347,160,64,64,0,PASS
+K8_N4_D8_extreme_W4_lanes4,4,gates,347,160,64,64,3953606,PASS
+K8_N4_D8_extreme_W8_lanes4,4,rtl,379,192,64,64,0,PASS
+K8_N4_D8_extreme_W8_lanes4,4,gates,379,192,64,64,4116968,PASS

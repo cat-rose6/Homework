@@ -1,0 +1,5 @@
+comparison,stress,bits,one_lane_cycles,four_lane_cycles,speedup_x,one_lane_energy_nJ,four_lane_energy_nJ,energy_saving_percent,notes
+one_vs_four_lanes,normal,4,683,347,1.968299711815562,17.59930271659,11.26507600159,35.99135043588423,"Matched signed inputs, pre-layout zero-delay VCD; 100 MHz ideal clock assumption"
+one_vs_four_lanes,normal,8,715,379,1.8865435356200528,19.581613551500002,12.709631906570001,35.0940520139291,"Matched signed inputs, pre-layout zero-delay VCD; 100 MHz ideal clock assumption"
+one_vs_four_lanes,extreme,4,683,347,1.968299711815562,17.83706645001,11.318563691989999,36.544701878465816,"Matched signed inputs, pre-layout zero-delay VCD; 100 MHz ideal clock assumption"
+one_vs_four_lanes,extreme,8,715,379,1.8865435356200528,19.817861670750002,12.80935952202,35.36457295528579,"Matched signed inputs, pre-layout zero-delay VCD; 100 MHz ideal clock assumption"

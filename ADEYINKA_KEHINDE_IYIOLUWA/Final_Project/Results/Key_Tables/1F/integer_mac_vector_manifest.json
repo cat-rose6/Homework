@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "vectors": [
+    {
+      "group": "gated_attention",
+      "module": "model.layers.3.self_attn.k_proj",
+      "weight_bits": 8,
+      "A_shape": [
+        2,
+        1024
+      ],
+      "W_shape": [
+        8,
+        1024
+      ],
+      "K": 1024,
+      "max_accumulator_abs": 19903,
+      "max_integer_vs_float_reconstruction_abs_error": 4.440892098500626e-16,
+      "vector_file": "rtl_vectors_gated_attention_W8A8.npz",
+      "hex_weight": "rtl_vectors_gated_attention_W8A8_weight.hex",
+      "hex_activation": "rtl_vectors_gated_attention_W8A8_activation.hex",
+      "hex_accumulator": "rtl_vectors_gated_attention_W8A8_accumulator.hex"
+    },
+    {
+      "group": "gated_attention",
+      "module": "model.layers.3.self_attn.k_proj",
+      "weight_bits": 4,
+      "A_shape": [
+        2,
+        1024
+      ],
+      "W_shape": [
+        8,
+        1024
+      ],
+      "K": 1024,
+      "max_accumulator_abs": 1032,
+      "max_integer_vs_float_reconstruction_abs_error": 6.661338147750939e-16,
+      "vector_file": "rtl_vectors_gated_attention_W4A8.npz",
+      "hex_weight": "rtl_vectors_gated_attention_W4A8_weight.hex",
+      "hex_activation": "rtl_vectors_gated_attention_W4A8_activation.hex",
+      "hex_accumulator": "rtl_vectors_gated_attention_W4A8_accumulator.hex"
+    },
+    {
+      "group": "gated_deltanet",
+      "module": "model.layers.13.linear_attn.in_proj_a",
+      "weight_bits": 8,
+      "A_shape": [
+        2,
+        1024
+      ],
+      "W_shape": [
+        8,
+        1024
+      ],
+      "K": 1024,
+      "max_accumulator_abs": 38064,
+      "max_integer_vs_float_reconstruction_abs_error": 1.3322676295501878e-15,
+      "vector_file": "rtl_vectors_gated_deltanet_W8A8.npz",
+      "hex_weight": "rtl_vectors_gated_deltanet_W8A8_weight.hex",
+      "hex_activation": "rtl_vectors_gated_deltanet_W8A8_activation.hex",
+      "hex_accumulator": "rtl_vectors_gated_deltanet_W8A8_accumulator.hex"
+    },
+    {
+      "group": "gated_deltanet",
+      "module": "model.layers.13.linear_attn.in_proj_a",
+      "weight_bits": 4,
+      "A_shape": [
+        2,
+        1024
+      ],
+      "W_shape": [
+        8,
+        1024
+      ],
+      "K": 1024,
+      "max_accumulator_abs": 1995,
+      "max_integer_vs_float_reconstruction_abs_error": 1.7763568394002505e-15,
+      "vector_file": "rtl_vectors_gated_deltanet_W4A8.npz",
+      "hex_weight": "rtl_vectors_gated_deltanet_W4A8_weight.hex",
+      "hex_activation": "rtl_vectors_gated_deltanet_W4A8_activation.hex",
+      "hex_accumulator": "rtl_vectors_gated_deltanet_W4A8_accumulator.hex"
+    },
+    {
+      "group": "feed_forward",
+      "module": "model.layers.13.mlp.down_proj",
+      "weight_bits": 8,
+      "A_shape": [
+        2,
+        3584
+      ],
+      "W_shape": [
+        8,
+        3584
+      ],
+      "K": 3584,
+      "max_accumulator_abs": 3488,
+      "max_integer_vs_float_reconstruction_abs_error": 2.7755575615628914e-17,
+      "vector_file": "rtl_vectors_feed_forward_W8A8.npz",
+      "hex_weight": "rtl_vectors_feed_forward_W8A8_weight.hex",
+      "hex_activation": "rtl_vectors_feed_forward_W8A8_activation.hex",
+      "hex_accumulator": "rtl_vectors_feed_forward_W8A8_accumulator.hex"
+    },
+    {
+      "group": "feed_forward",
+      "module": "model.layers.13.mlp.down_proj",
+      "weight_bits": 4,
+      "A_shape": [
+        2,
+        3584
+      ],
+      "W_shape": [
+        8,
+        3584
+      ],
+      "K": 3584,
+      "max_accumulator_abs": 209,
+      "max_integer_vs_float_reconstruction_abs_error": 0.0,
+      "vector_file": "rtl_vectors_feed_forward_W4A8.npz",
+      "hex_weight": "rtl_vectors_feed_forward_W4A8_weight.hex",
+      "hex_activation": "rtl_vectors_feed_forward_W4A8_activation.hex",
+      "hex_accumulator": "rtl_vectors_feed_forward_W4A8_accumulator.hex"
+    }
+  ],
+  "hex_format": "Each line one byte (2 hex digits); INT4 packed low nibble first. Accumulator one 32-bit two's-complement word (8 hex digits) per line. Flatten arrays row-major.",
+  "note": "Golden vectors use integer dot product exactly, then dequantize; full model PPL uses fake activation quantization and float matmul."
+}

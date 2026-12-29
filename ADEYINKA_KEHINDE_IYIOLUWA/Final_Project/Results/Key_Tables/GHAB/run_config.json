@@ -1,0 +1,101 @@
+{
+  "version": "task_ghab_combined_kaggle_v1",
+  "model": "Qwen/Qwen3.5-0.8B",
+  "model_commit": "2fc06364715b967f1860aea9cf38778875588b17",
+  "wikitext_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "lambada_revision": "900124bf3b8235c6daf21033af9948b3f07346c4",
+  "historical_calibration_match": true,
+  "lambada_sample_size": 512,
+  "lambada_tokenized_sha256": "8853a8356c3397db37e2102bf57fb284fc36e63c857d097120e9becf721653f8",
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1",
+  "dtype": "torch.float16",
+  "gpu": "Tesla T4",
+  "cuda_capability": [
+    7,
+    5
+  ],
+  "cuda_visible_device_count": 2,
+  "device_policy": "single GPU (0); no data parallelism",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0"
+  },
+  "module_count": 186,
+  "selected_weights": 497614848,
+  "calibration_tokens": 1024,
+  "calibration_sha256": "2143a0b76fbee3831081d88e2835c2bb421e9c3e50199a59159d9c643b1f8f72",
+  "calibration_split": "train",
+  "calibration_sequence_length": 256,
+  "slices": {
+    "full_wikitext2_test": {
+      "offset": 0,
+      "tokens": 297193,
+      "sha256": "6cbae07a8f785c55d6d2ddf23b9c9524c93467ab001138e6910b78a8893befbf"
+    }
+  },
+  "evaluation_split": "test",
+  "max_context": 1024,
+  "stride": 512,
+  "mixed04_blocks": [
+    3,
+    8,
+    9,
+    13
+  ],
+  "mixed04_module_sha256": "5ccbef3527ef6e262f2f62f0839041942edb9a316dadee7542cb5c5dc37c6915",
+  "smooth_alpha": 0.5,
+  "smooth_scale_clamp": [
+    0.01,
+    100.0
+  ],
+  "policies": [
+    [
+      "bf16_or_fp16_reference",
+      "fp",
+      "none"
+    ],
+    [
+      "w8_only",
+      "w8",
+      "none"
+    ],
+    [
+      "w8a8_static_original",
+      "w8",
+      "static"
+    ],
+    [
+      "w8a8_dynamic_token",
+      "w8",
+      "dynamic"
+    ],
+    [
+      "w8a8_dynamic_pow2",
+      "w8",
+      "pow2"
+    ],
+    [
+      "w8a8_smooth_dynamic",
+      "smooth",
+      "dynamic"
+    ],
+    [
+      "mixed04_weight_only",
+      "mixed",
+      "none"
+    ],
+    [
+      "mixed04_static_a8",
+      "mixed",
+      "static"
+    ],
+    [
+      "mixed04_dynamic_a8",
+      "mixed",
+      "dynamic"
+    ]
+  ],
+  "target_ppl_penalty_pct": 5.0,
+  "scope": "fake quantization only; no native integer inference or RTL integration; WikiText-2 test previously used in Task 1E; fixed LAMBADA sample not used for calibration or Task 1G selection; no claim of official full LAMBADA score"
+}

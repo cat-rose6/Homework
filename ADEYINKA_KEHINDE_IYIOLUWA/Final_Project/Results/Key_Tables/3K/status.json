@@ -1,0 +1,28 @@
+{
+  "stage": "3K",
+  "status": "PASS_POST_CTS_CONNECTIVITY_AND_WORKLOAD_REPLAY",
+  "scope": "DEF connectivity audit and exact post-CTS netlist zero-delay workload replay; not formal equivalence, timing simulation, routing or signoff",
+  "original_instances": 15521,
+  "retained_instances": 15521,
+  "post_instances": 16244,
+  "unchanged_nonclock_nets": 15617,
+  "changed_original_nets": [
+    "clk"
+  ],
+  "new_clock_nets": 399,
+  "clock_sinks_reached": 3461,
+  "clock_buffers": 399,
+  "dummy_loads": 324,
+  "min_buffer_depth": 3,
+  "max_buffer_depth": 4,
+  "clock_connectivity": "PASS",
+  "input_h_sha256": "1a8b1aa3caaeb642b8458d1ea8972f446222ef3e6cf154e10a4318b55ec08d0a",
+  "input_j_sha256": "4ae6aa484ed241f7b3d9f712337b7f3eacf76d09fa265368b9635258498be8d6",
+  "post_cts_v_sha256": "0123ba06bb24e775320b898d7105a817ac46c5a388d152a679ecacc409cb4323",
+  "liberty_sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "vector_integrity": "PASS",
+  "simulated_cell_types": 72,
+  "liberty_json_pin_direction_crosscheck": "PASS",
+  "simulations_passed": 6,
+  "outputs_checked": 384
+}

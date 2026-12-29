@@ -1,0 +1,3 @@
+top,mapped_cell_instances,cell_area_um2,clock_period_ns,wns_ns,tns_ns,reported_path_count,timing_met_at_100MHz_under_assumptions,critical_path_startpoint,critical_path_endpoint,input_netlist_sha256,clock_frequency_MHz_measured,power_mW_measured,TOPS_per_W_measured
+task3a_lane1_top,18426,35355.124,10.0,0.0,0.0,12,True,bus_addr[1] (input port clocked by core_clk),_34713_ (rising edge-triggered flip-flop clocked by core_clk),24b7e9d553a754cb0e0245b60d4067394f3922856fbe1972024cec4f60edf5bf,,,
+task3a_lane4_top,33228,54374.39,10.0,0.0,0.0,12,True,bus_addr[1] (input port clocked by core_clk),_65670_ (rising edge-triggered flip-flop clocked by core_clk),86ce8a7c9b8f60f94ba6d66fb5dd8b5312840fb2c701e418905f06004c96e8e3,,,

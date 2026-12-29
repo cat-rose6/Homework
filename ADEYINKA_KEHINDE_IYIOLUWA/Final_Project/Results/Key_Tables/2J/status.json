@@ -1,0 +1,12 @@
+{
+  "stage": "2J",
+  "status": "PASS",
+  "method": "paired RTL readback modes (raw, quant, full)",
+  "simulation_cases": 48,
+  "full_diagnostic_cases": 16,
+  "checked_read_transactions": 13056,
+  "matched_comparisons": 16,
+  "lane_pairs": 8,
+  "min_quant_only_speedup": 1.886544,
+  "max_quant_only_speedup": 2.354421
+}

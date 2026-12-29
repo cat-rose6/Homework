@@ -1,0 +1,30 @@
+{
+  "stage": "Task 2F",
+  "status": "PASS",
+  "checks": {
+    "python_reference": {
+      "status": "PASS",
+      "cases": 16,
+      "outputs": 2176,
+      "clipped": 904
+    },
+    "compile_lane1": "PASS",
+    "compile_lane4": "PASS",
+    "rtl_simulation": {
+      "status": "PASS",
+      "cases": 16,
+      "outputs": 2176
+    },
+    "yosys_lane1": "PASS",
+    "generic_cells_lane1": 13690,
+    "yosys_lane4": "PASS",
+    "generic_cells_lane4": 25362
+  },
+  "limitations": [
+    "Fixed test scales, not Qwen calibration",
+    "Synthetic Task2D inputs, not model activations",
+    "No softmax/masking/DeltaNet state updates",
+    "Two distinct compute engines remain",
+    "No power/physical area/frequency/PPL measurement"
+  ]
+}

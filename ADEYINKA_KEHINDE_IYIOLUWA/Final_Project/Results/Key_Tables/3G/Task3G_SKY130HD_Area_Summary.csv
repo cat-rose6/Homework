@@ -1,0 +1,3 @@
+top,lanes,sky130hd_cells,sky130hd_cell_area_um2,scope,timing_measured,power_measured,placed_routed
+task3a_lane1_top,1,15521,174527.3856,pre-layout cell-sum,False,False,False
+task3a_lane4_top,4,30318,262778.2752,pre-layout cell-sum,False,False,False
