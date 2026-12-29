@@ -1,0 +1,186 @@
+{
+  "1B": {
+    "source": "Source_Code/Quantization/Qwen35_Task1B_FULL_WIKITEXT2_ONE_CELL.py",
+    "inputs": []
+  },
+  "1C": {
+    "source": "Source_Code/Quantization/Qwen35_Task1C_Architecture_Sensitivity_ONE_CELL.py",
+    "inputs": []
+  },
+  "1D": {
+    "source": "Source_Code/Quantization/Qwen35_Task1D_Layerwise_Sensitivity_FIXED.py",
+    "inputs": []
+  },
+  "1E": {
+    "source": "Source_Code/Quantization/Qwen35_Task1E_Frozen_Full_Test_ONE_CELL.py",
+    "inputs": []
+  },
+  "1F": {
+    "source": "Source_Code/Quantization/Qwen35_Task1F_Activation_Integer_MAC_ONE_CELL.py",
+    "inputs": []
+  },
+  "1G": {
+    "source": "Source_Code/Quantization/Qwen35_Task1G_Adaptive_INT8_Kaggle.py",
+    "inputs": []
+  },
+  "2A": {
+    "source": "Source_Code/Verification/Qwen35_Task2A_RTL_Verification_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task1F_Activation_Integer_MAC_Results.zip"
+    ]
+  },
+  "2B": {
+    "source": "Source_Code/Verification/Qwen35_Task2B_GEMV_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task2A_RTL_Results.zip"
+    ]
+  },
+  "2C": {
+    "source": "Source_Code/Verification/Qwen35_Task2C_Attention_ONE_CELL.py",
+    "inputs": []
+  },
+  "2D": {
+    "source": "Source_Code/Verification/Qwen35_Task2D_Unified_Integration_ONE_CELL.py",
+    "inputs": []
+  },
+  "2E": {
+    "source": "Source_Code/Verification/Qwen35_Task2E_QuantDequant_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task2D_Unified_Integration_Results.zip"
+    ]
+  },
+  "2F": {
+    "source": "Source_Code/Verification/Qwen35_Task2F_Integrated_Quant_FIXED_ONE_CELL.py",
+    "inputs": []
+  },
+  "2G": {
+    "source": "Source_Code/Verification/Qwen35_Task2G_Transfer_Latency_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task2F_Integrated_Quant_Results (1).zip"
+    ]
+  },
+  "2H": {
+    "source": "Source_Code/Verification/Qwen35_Task2H_Serialized_IO_FIXED_ONE_CELL(1).py",
+    "inputs": []
+  },
+  "2I": {
+    "source": "Source_Code/Verification/Qwen35_Task2I_Shared_Bus_ONE_CELL.py",
+    "inputs": []
+  },
+  "2J": {
+    "source": "Source_Code/Verification/Qwen35_Task2J_Readback_Policy_ONE_CELL.py",
+    "inputs": []
+  },
+  "3A": {
+    "source": "Source_Code/Hardware/Qwen35_Task3A_Yosys_Baseline_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task2J_Readback_Policy_Results.zip"
+    ]
+  },
+  "3B": {
+    "source": "Source_Code/Hardware/Qwen35_Task3B_Nangate45_TechMapping_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3A_Yosys_Baseline_Results.zip"
+    ]
+  },
+  "3C": {
+    "source": "Source_Code/Hardware/Qwen35_Task3C_OpenSTA_Timing_CUDD_REPAIRED_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3B_Nangate45_TechMapping_Results.zip"
+    ]
+  },
+  "3D": {
+    "source": "Source_Code/Hardware/Qwen35_Task3D_OpenSTA_Power_Scenarios_PACKAGING_FIXED_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3B_Nangate45_TechMapping_Results.zip"
+    ]
+  },
+  "3F": {
+    "source": "Source_Code/Hardware/Qwen35_Task3F_Matched_Operands_VCD_Power_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3D_Activity_Power_Results_RECOVERED.zip"
+    ]
+  },
+  "3G": {
+    "source": "Source_Code/Hardware/Qwen35_Task3G_SKY130HD_Mapping_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3B_Nangate45_TechMapping_Results.zip"
+    ]
+  },
+  "3H": {
+    "source": "Source_Code/Hardware/Qwen35_Task3H_R3_SKY130_Placement_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3G_SKY130HD_Results(3).zip"
+    ],
+    "aliases": {
+      "Qwen35_Task3G_SKY130HD_Results(3).zip": "Qwen35_Task3G_SKY130HD_Results.zip"
+    }
+  },
+  "3I": {
+    "source": "Source_Code/Hardware/Qwen35_Task3I_PreCTS_Timing_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3H_R3_SKY130_Placement_Results (2).zip"
+    ]
+  },
+  "3J": {
+    "source": "Source_Code/Hardware/Qwen35_Task3J_Clock_Tree_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3H_R3_SKY130_Placement_Results (2).zip"
+    ]
+  },
+  "3K": {
+    "source": "Source_Code/Hardware/Qwen35_Task3K_PostCTS_Verification_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3H_R3_SKY130_Placement_Results (2).zip",
+      "Results/Original_Archives/Qwen35_Task3J_Clock_Tree_Results.zip"
+    ]
+  },
+  "3L": {
+    "source": "Source_Code/Hardware/Qwen35_Task3L_PDN_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3J_Clock_Tree_Results.zip",
+      "Results/Original_Archives/Qwen35_Task3K_PostCTS_Verification_Results.zip"
+    ]
+  },
+  "3M": {
+    "source": "Source_Code/Hardware/Qwen35_Task3M_Global_Routing_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3L_PDN_Results.zip"
+    ]
+  },
+  "3NP": {
+    "source": "Source_Code/Hardware/Qwen35_Task3NP_R1_PostRoute_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3M_Global_Routing_Results.zip"
+    ]
+  },
+  "3OP": {
+    "source": "Source_Code/Hardware/Qwen35_Task3OP_R2_Resume_ONE_CELL.py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3NP_R1_PostRoute_Results.zip"
+    ]
+  },
+  "3PQ": {
+    "source": "Source_Code/Hardware/Qwen35_Task3PQ_R3_Timing_Power_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3OP_R2_Extracted_Timing_Results(1).zip"
+    ]
+  },
+  "3R1": {
+    "source": "Source_Code/Hardware/Qwen35_Task3R1_Antenna_Repair_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3OP_R2_Extracted_Timing_Results(1).zip"
+    ]
+  },
+  "3R2": {
+    "source": "Source_Code/Hardware/Qwen35_Task3R2_Antenna_Repair_ONE_CELL(1).py",
+    "inputs": [
+      "Results/Original_Archives/Qwen35_Task3OP_R2_Extracted_Timing_Results(1).zip",
+      "Results/Original_Archives/Qwen35_Task3R1_Antenna_Repair_Results.zip"
+    ]
+  },
+  "GHAB": {
+    "source": "Source_Code/Quantization/Qwen35_TaskGHAB_Combined_Kaggle.py",
+    "inputs": []
+  }
+}

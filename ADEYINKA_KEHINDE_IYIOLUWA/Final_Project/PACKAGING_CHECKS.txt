@@ -1,0 +1,12 @@
+Submission preparation verification
+-----------------------------------
+Fresh offline verification: PASSED.
+Original archived experiment ZIPs: 35, all CRC-tested.
+Original source Python files: 34, all parsed with ast.parse.
+Task 2J embedded deterministic corpus: SHA-256 verified.
+Original Verilog/SystemVerilog sources: checked against archive and source hash records.
+Exact predecessor archive hashes: 9 verified.
+Fresh independent Python signed integer MAC checks: 96/96, spanning W4A8 and W8A8 in three model projection groups.
+Stage 3R2 input staging: checked, both required original checkpoints copied successfully.
+Fresh RTL rerun: not performed; iverilog/vvp not installed in packaging environment. Launcher reported missing tool correctly.
+GPU and EDA flow: not rerun. Archived experimental outputs and their claims are historical.
