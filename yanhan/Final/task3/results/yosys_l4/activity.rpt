@@ -1,0 +1,5 @@
+saif        63057
+unannotated  9424
+Power activity: gate saif
+Requested source: qk_head256_context129_l4_d64_20000ps.saif, scope: tb_llm_accel/dut
+SAIF compatibility: ModelSim PROGRAM_VERSION renamed to VERSION in header only

@@ -1,0 +1,19 @@
+top	llm_accel
+library	slow_vdd1v0_basicCells.lib
+clock_ns	20
+io_delay_ns	2.0
+uncertainty_ns	0.5
+input_transition_ns	0.1
+output_load_ff	1
+input_bits	159
+output_bits	73
+mapped_instances	20294
+clocked_registers	2877
+worst_setup_slack_ns	3.10481
+worst_reg_to_reg_slack_ns	3.10481
+power_activity	gate saif
+annotated_pins	63057
+internal_power_w	1.955720e-04
+switching_power_w	1.550681e-05
+leakage_power_w	1.422122e-06
+total_power_w	2.125009e-04

@@ -1,0 +1,7 @@
+strash
+balance
+rewrite
+balance
+&get -n
+&nf -D 20000
+&put

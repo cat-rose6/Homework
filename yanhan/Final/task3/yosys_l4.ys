@@ -1,0 +1,10 @@
+read_liberty -lib -ignore_miss_dir /opt/eda2/gpdk045/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib
+read_verilog -sv ../task2/rtl/fixed_scale_rne.sv ../task2/rtl/dot_pe.sv ../task2/rtl/llm_accel.sv
+hierarchy -check -top llm_accel -chparam LANES 4 -chparam DEPTH 64
+synth -top llm_accel -flatten -noabc
+dfflibmap -liberty /opt/eda2/gpdk045/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib
+abc -exe berkeley-abc -script abc_map.script -liberty /opt/eda2/gpdk045/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib
+delete t:$scopeinfo
+clean -purge
+tee -o yosys_l4_stat.rpt stat -liberty /opt/eda2/gpdk045/gsclib045_all_v4.4/gsclib045/timing/slow_vdd1v0_basicCells.lib llm_accel
+write_verilog -noattr -noexpr yosys_l4.v

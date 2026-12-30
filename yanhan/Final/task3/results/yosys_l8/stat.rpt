@@ -1,0 +1,71 @@
+
+11. Printing statistics.
+
+=== llm_accel ===
+
+   Number of wires:              24435
+   Number of wire bits:          29707
+   Number of public wires:         200
+   Number of public wire bits:    5470
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              29510
+     ACHCONX2                      983
+     AND2X1                        660
+     AND3XL                         65
+     AND4X1                         13
+     AO21X1                         30
+     AO22X1                          2
+     AOI211XL                       42
+     AOI21X1                       588
+     AOI221X1                       20
+     AOI22X1                        69
+     AOI2BB1X1                      93
+     AOI31X1                        54
+     AOI32X1                        27
+     AOI33XL                        22
+     CLKXOR2X1                     614
+     DFFQXL                       4920
+     DFFRHQX1                      280
+     DFFRHQX4                        7
+     INVX1                         501
+     MX2X1                       10161
+     MX3XL                          14
+     MX4XL                          34
+     MXI2XL                        106
+     MXI3XL                          1
+     MXI4X1                         52
+     NAND2BX1                      573
+     NAND2X1                      2234
+     NAND3BXL                      124
+     NAND3X1                        75
+     NAND4BBXL                       6
+     NAND4BX1                       12
+     NAND4XL                       134
+     NOR2BX1                       392
+     NOR2X1                       1366
+     NOR3BX1                        27
+     NOR3X1                        130
+     NOR4BBX1                        5
+     NOR4BX1                        14
+     NOR4X1                         85
+     OA21X1                        100
+     OA22X1                         23
+     OAI211X1                       62
+     OAI21X1                       496
+     OAI221X1                       18
+     OAI22X1                       121
+     OAI2BB1X1                     216
+     OAI31X1                        54
+     OAI32X1                       110
+     OAI33X1                         1
+     OR2X1                         346
+     OR3X1                          50
+     OR4X1                          28
+     XNOR2X1                      2272
+     XNOR3X1                       811
+     XOR3X1                        267
+
+   Chip area for module '\llm_accel': 93824.964000
+

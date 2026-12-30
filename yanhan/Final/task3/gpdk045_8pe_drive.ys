@@ -1,0 +1,6 @@
+# DEPTH=64 uses seven bits in issued, the counter driving the memory read address.
+# Use the X4 drive of the same resettable D flip-flop on these seven outputs.
+select -set address_counter llm_accel/w:issued %ci1 llm_accel/t:DFFRHQX1 %i
+select -assert-count 7 @address_counter
+chtype -set DFFRHQX4 @address_counter
+select -unset address_counter
