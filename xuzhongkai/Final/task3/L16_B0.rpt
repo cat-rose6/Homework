@@ -1,0 +1,50 @@
+   Chip area for module '\engine': 169040.873600
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _54904_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: _55036_ (rising edge-triggered flip-flop clocked by core)
+Path Group: core
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _54904_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   7.7609    7.7609 ^ _54904_/Q (sky130_fd_sc_hd__dfxtp_1)
+  13.7281   21.4890 v _27390_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.0359   21.5249 ^ _27392_/Y (sky130_fd_sc_hd__nand2_1)
+   0.2458   21.7707 v _27412_/Y (sky130_fd_sc_hd__nand3_1)
+   0.2770   22.0477 ^ _27414_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.0991   22.1467 v _27514_/Y (sky130_fd_sc_hd__nand3_1)
+   0.3664   22.5131 ^ _27515_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0035   22.5166 ^ _55036_/D (sky130_fd_sc_hd__dfxtp_1)
+            22.5166   data arrival time
+
+  80.0000   80.0000   clock core (rise edge)
+   0.0000   80.0000   clock network delay (ideal)
+   0.0000   80.0000   clock reconvergence pessimism
+            80.0000 ^ _55036_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0919   79.9081   library setup time
+            79.9081   data required time
+-------------------------------------------------------------
+            79.9081   data required time
+           -22.5166   data arrival time
+-------------------------------------------------------------
+            57.3915   slack (MET)
+
+
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power
+------------------------------------------------------------------------
+Sequential           9.517791e-04 5.385792e-05 7.011685e-09 1.005644e-03  13.3%
+Combinational        3.913302e-03 2.645387e-03 6.299636e-08 6.558753e-03  86.7%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                4.865089e-03 2.699271e-03 7.000873e-08 7.564430e-03 100.0%
+                            64.3%        35.7%         0.0%

@@ -1,0 +1,45 @@
+   Chip area for module '\engine': 169044.627200
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _54881_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: x_req (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _54881_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   7.7617    7.7617 ^ _54881_/Q (sky130_fd_sc_hd__dfxtp_1)
+  13.7289   21.4907 v _27386_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.2417   21.7324 ^ _48003_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.0003   21.7327 ^ x_req (out)
+            21.7327   data arrival time
+
+  80.0000   80.0000   clock core (rise edge)
+   0.0000   80.0000   clock network delay (ideal)
+   0.0000   80.0000   clock reconvergence pessimism
+  -2.0000   78.0000   output external delay
+            78.0000   data required time
+-------------------------------------------------------------
+            78.0000   data required time
+           -21.7327   data arrival time
+-------------------------------------------------------------
+            56.2673   slack (MET)
+
+
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power
+------------------------------------------------------------------------
+Sequential           9.528192e-04 5.426380e-05 7.011684e-09 1.007090e-03  13.3%
+Combinational        3.933068e-03 2.651380e-03 6.298658e-08 6.584511e-03  86.7%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                4.885869e-03 2.705670e-03 6.999895e-08 7.591608e-03 100.0%
+                            64.4%        35.6%         0.0%

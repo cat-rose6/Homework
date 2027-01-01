@@ -1,0 +1,80 @@
+   Chip area for module '\engine': 107116.483200
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _35460_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: scaled[12] (output port clocked by core)
+Path Group: core
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _35460_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   1.9708    1.9708 ^ _35460_/Q (sky130_fd_sc_hd__dfxtp_1)
+   2.0784    4.0492 v _17582_/Y (sky130_fd_sc_hd__clkinv_1)
+   1.4681    5.5173 ^ _29118_/Y (sky130_fd_sc_hd__nand3_1)
+   0.9296    6.4469 v _29134_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.5622    7.0092 ^ _32569_/Y (sky130_fd_sc_hd__nand2_1)
+   0.4035    7.4127 v _32747_/Y (sky130_fd_sc_hd__nand2_1)
+   0.2426    7.6553 ^ _34341_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    7.7684 v _34346_/Y (sky130_fd_sc_hd__nand3_1)
+   0.1318    7.9001 ^ _34347_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0540    7.9541 v _34360_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0978    8.0519 ^ _34361_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1695    8.2214 v _34362_/Y (sky130_fd_sc_hd__nand3_1)
+   0.1490    8.3704 v _34488_/X (sky130_fd_sc_hd__o211a_1)
+   0.3316    8.7020 ^ _34490_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0925    8.7945 v _34491_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1655    8.9599 ^ _34492_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1889    9.1488 v _34507_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2509    9.3997 v _34611_/X (sky130_fd_sc_hd__and3_2)
+   0.3343    9.7340 ^ _34613_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0927    9.8267 v _34614_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1944   10.0212 ^ _34615_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.2069   10.2280 v _34628_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2362   10.4642 v _34674_/X (sky130_fd_sc_hd__and3_2)
+   0.1161   10.5803 ^ _34766_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.0880   10.6683 v _34855_/Y (sky130_fd_sc_hd__nand3_1)
+   0.0828   10.7511 ^ _34856_/Y (sky130_fd_sc_hd__nand3_1)
+   0.2044   10.9554 v _34875_/Y (sky130_fd_sc_hd__nand4_1)
+   0.2106   11.1660 ^ _34885_/Y (sky130_fd_sc_hd__nand4_1)
+   0.1773   11.3433 v _34927_/Y (sky130_fd_sc_hd__nand3_1)
+   0.3549   11.6982 ^ _34962_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.1540   11.8522 v _34963_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.3048   12.1570 ^ _34967_/Y (sky130_fd_sc_hd__a211oi_1)
+   0.1374   12.2944 v _35120_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1336   12.4279 ^ _35121_/Y (sky130_fd_sc_hd__nor2_1)
+   0.0888   12.5168 v _35127_/Y (sky130_fd_sc_hd__nand3_1)
+   0.5839   13.1007 ^ _35128_/Y (sky130_fd_sc_hd__o22ai_1)
+   0.1930   13.2937 v _35157_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1631   13.4568 ^ _35158_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0006   13.4573 ^ scaled[12] (out)
+            13.4573   data arrival time
+
+  80.0000   80.0000   clock core (rise edge)
+   0.0000   80.0000   clock network delay (ideal)
+   0.0000   80.0000   clock reconvergence pessimism
+  -2.0000   78.0000   output external delay
+            78.0000   data required time
+-------------------------------------------------------------
+            78.0000   data required time
+           -13.4573   data arrival time
+-------------------------------------------------------------
+            64.5427   slack (MET)
+
+
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power
+------------------------------------------------------------------------
+Sequential           6.465670e-04 2.935632e-05 4.851405e-09 6.759282e-04  13.7%
+Combinational        2.576833e-03 1.667574e-03 3.853338e-08 4.244446e-03  86.3%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                3.223398e-03 1.696927e-03 4.338471e-08 4.920369e-03 100.0%
+                            65.5%        34.5%         0.0%
