@@ -1,0 +1,12 @@
+[PASS] filled all 65536 IMEM words through inst_wen/instr_in
+[PASS] image program: y = -7 + 3*5 + (-4)*(-6) = 0020
+[PASS] NOP opcode=5 (word AFFF): RF/DMEM/MAC.psum unchanged
+[PASS] NOP opcode=6 (word CFFF): RF/DMEM/MAC.psum unchanged
+[PASS] NOP opcode=7 (word EFFF): RF/DMEM/MAC.psum unchanged
+[PASS] NOP opcode=0 (word 1FFF): RF/DMEM/MAC.psum unchanged
+[PASS] NOP opcode=0 (word 0000): RF/DMEM/MAC.psum unchanged
+[PASS] NOP opcode=0 (word 0000): RF/DMEM/MAC.psum unchanged
+[INFO] final: pc=0013 R5=0020 psum=0020 y=0020
+=== TEST SUMMARY ===
+TEST PASSED: all checks succeeded (0 errors)
+ver/tb_literisc.v:268: $finish called at 655566000 (1ps)
