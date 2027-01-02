@@ -26,7 +26,7 @@ pc = 000D, R5 = 0020, psum = 0020, y = DMEM[6] = 0020
 | `ver/filelist.f` | 编译文件列表 |
 | `ver/sim.log` | 本次仿真输出 |
 | `ver/waveform.png` | 执行阶段 GTKWave 波形截图 |
-| `LiteRISC简易处理器实验报告.pdf/.docx` | 实验报告 |
+| `LiteRISC简易处理器实验报告.pdf` | 实验报告 |
 
 ## 运行
 
